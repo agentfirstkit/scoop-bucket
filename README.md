@@ -16,7 +16,7 @@ Then run one complete 64-bit Windows install command from the table.
 
 | Manifest | Version | Install command | Description |
 |---|---|---|---|
-| [afdata](bucket/afdata.json) | 0.39.0 | `scoop install agentfirstkit/afdata` | Lint, render, and safely edit structured agent-facing data |
+| [afdata](bucket/afdata.json) | 0.39.1 | `scoop install agentfirstkit/afdata` | Lint, render, and safely edit structured agent-facing data |
 | [afhttp](bucket/afhttp.json) | 0.16.1 | `scoop install agentfirstkit/afhttp` | Private browser automation with explicit profiles and takeover |
 | [afmail](bucket/afmail.json) | 0.13.0 | `scoop install agentfirstkit/afmail` | Local-first inbox triage, drafting, review, and delivery |
 | [afpay](bucket/afpay.json) | 0.11.0 | `scoop install agentfirstkit/afpay` | Policy-controlled payments across multiple wallet networks |
