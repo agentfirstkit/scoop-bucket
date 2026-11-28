@@ -22,7 +22,7 @@ Then run one complete 64-bit Windows install command from the table.
 | [afpay](bucket/afpay.json) | 0.11.0 | `scoop install agentfirstkit/afpay` | Policy-controlled payments across multiple wallet networks |
 | [afpdf](bucket/afpdf.json) | 0.1.0 | `scoop install agentfirstkit/afpdf` | Article text, structure, and images recovered from PDF layouts |
 | [afpsql](bucket/afpsql.json) | 0.13.0 | `scoop install agentfirstkit/afpsql` | Structured PostgreSQL access with explicit read and write modes; also installs `afpsql-readonly` |
-| [afslug](bucket/afslug.json) | 0.9.2 | `scoop install agentfirstkit/afslug` | Deterministic Unicode slugs for filesystem and URL segments |
+| [afslug](bucket/afslug.json) | 0.9.3 | `scoop install agentfirstkit/afslug` | Deterministic Unicode slugs for filesystem and URL segments |
 | [afui](bucket/afui.json) | 0.9.0 | `scoop install agentfirstkit/afui` | Typed local interfaces for agent workflows needing human input |
 
 <!-- Generated from the package channel policy; do not edit by hand. -->
