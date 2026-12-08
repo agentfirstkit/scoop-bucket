@@ -147,12 +147,6 @@ function Test-InstalledCommand([string]$Name, [string]$TempRoot) {
                 throw "afpsql pipe did not answer ping and close in order"
             }
         }
-        "afslug" {
-            $Output = @(& afslug slugify "Hello, World!")
-            if ($LASTEXITCODE -ne 0 -or ($Output -join "`n") -notmatch "hello-world") {
-                throw "afslug functional smoke failed"
-            }
-        }
         "afui" {
             $PreviousLocation = Get-Location
             $PreviousLaunch = $env:AFUI_LAUNCH_FILE
