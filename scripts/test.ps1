@@ -165,7 +165,7 @@ function Test-InstalledCommand([string]$Name, [string]$TempRoot) {
                     throw "afui frontend check differs from the offline fixture"
                 }
                 $Frontend = Get-Content -LiteralPath (Join-Path $TempRoot ".afui/frontends/inspector/panel/frontend.json") -Raw | ConvertFrom-Json
-                if ($Frontend.frontend_id -ne "smoke" -or $Frontend.ui_api_version -ne "1") {
+                if ($Frontend.frontend_id -ne "smoke" -or $Frontend.ui_api_version -ne "1.0") {
                     throw "afui frontend init wrote an unexpected manifest"
                 }
             } finally {
