@@ -1,12 +1,12 @@
 {
-  "version": "0.9.0",
-  "description": "Typed local interfaces for agent workflows needing human input",
+  "version": "0.10.0",
+  "description": "Interfaces agents describe by meaning to work with people live",
   "homepage": "https://github.com/agentfirstkit/agent-first-ui",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/agentfirstkit/agent-first-ui/releases/download/v0.9.0/afui-v0.9.0-x86_64-pc-windows-msvc.zip",
-      "hash": "9c0867784aa0922ce13e4d30c62f62b63b78ca95639cc68d7dfd75b73f059fb8"
+      "url": "https://github.com/agentfirstkit/agent-first-ui/releases/download/v0.10.0/afui-v0.10.0-x86_64-pc-windows-msvc.zip",
+      "hash": "31d4d953139ae35072cafeb87cf2b17583a1cf4732dc345eea72f52422184751"
     }
   },
   "bin": [
