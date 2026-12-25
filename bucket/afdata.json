@@ -1,12 +1,12 @@
 {
-  "version": "0.44.0",
+  "version": "0.45.0",
   "description": "Lint, render, and safely edit structured agent-facing data",
   "homepage": "https://github.com/agentfirstkit/agent-first-data",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/agentfirstkit/agent-first-data/releases/download/v0.44.0/afdata-v0.44.0-x86_64-pc-windows-msvc.zip",
-      "hash": "f20f80e74acbb6fe1c58968b1a296cf2bdec8bbf2485d93e32c844d5a00984dc"
+      "url": "https://github.com/agentfirstkit/agent-first-data/releases/download/v0.45.0/afdata-v0.45.0-x86_64-pc-windows-msvc.zip",
+      "hash": "f3e5dadc562e0c1b2d6513ff9e4ee40a8f9339df8d8c905e58404bf87b14b694"
     }
   },
   "bin": [
