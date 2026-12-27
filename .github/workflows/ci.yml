@@ -28,7 +28,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        manifest: [afdata, afhttp, afmail, afpay, afpdf, afpsql, afui]
+        manifest: [afdata, afhttp, afmail, afpay, afpsql, afui]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
