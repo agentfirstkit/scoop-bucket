@@ -16,7 +16,7 @@ Then run one complete 64-bit Windows install command from the table.
 
 | Manifest | Version | Install command | Description |
 |---|---|---|---|
-| [afdata](bucket/afdata.json) | 1.0.1 | `scoop install agentfirstkit/afdata` | Cross-platform data and file toolset built for AI agents (Linux/macOS/Windows) |
+| [afdata](bucket/afdata.json) | 1.1.0 | `scoop install agentfirstkit/afdata` | Cross-platform data and file toolset built for AI agents (Linux/macOS/Windows) |
 | [afhttp](bucket/afhttp.json) | 0.16.1 | `scoop install agentfirstkit/afhttp` | Web access for agents with browser escalation and takeover |
 | [afmail](bucket/afmail.json) | 0.13.0 | `scoop install agentfirstkit/afmail` | Local-first inbox triage, drafting, review, and delivery |
 | [afpay](bucket/afpay.json) | 0.11.0 | `scoop install agentfirstkit/afpay` | Policy-controlled payments across multiple wallet networks |

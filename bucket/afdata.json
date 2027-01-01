@@ -1,12 +1,12 @@
 {
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Cross-platform data and file toolset built for AI agents (Linux/macOS/Windows)",
   "homepage": "https://github.com/agentfirstkit/agent-first-data",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/agentfirstkit/agent-first-data/releases/download/v1.0.1/afdata-v1.0.1-x86_64-pc-windows-msvc.zip",
-      "hash": "b5212e58126a0fb825b8e668380e68442be04230292e635a3e6fa9de1853295c"
+      "url": "https://github.com/agentfirstkit/agent-first-data/releases/download/v1.1.0/afdata-v1.1.0-x86_64-pc-windows-msvc.zip",
+      "hash": "8ef6e8232b1a198312266339b5483733d454bca68f9a4713ae0601f39eec8287"
     }
   },
   "bin": [
